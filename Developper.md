@@ -1,1 +1,0 @@
-Currently, all functions are locals. You can't use custom functions or hook, I will add this to the script in a future update.
