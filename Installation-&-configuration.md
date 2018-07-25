@@ -1,3 +1,44 @@
 . . .
 
 ***
+
+As you can see, there is an in-game configuration menu. Therefore, you can edit the script's settings without going into a config file. It's rather simple, huh ;)
+
+![](https://i.imgur.com/vQpUBYD.gif)
+
+Here is some information about the filing of this menu.
+## Main configuration:
+| Name | Value | Description |
+| --- | --- | --- |
+| Maximum trunk space | Positive integer number | Maximum amount of items you can store in the trunk (without stacking them) |
+| Opening distance | Positive decimal number | Necessary distance between the player and the back of the car to open the trunk |
+| Pickup's distance | Positive decimal number | Necessary distance between the player, the entity he wants to pick up and the back of the car to store the entity in the trunk |
+| Enable sounds | Boolean | Activate (checked) or not (unchecked) the sounds of the trunk |
+| Opening key | Decimal | Set the key you need to press to open the trunk ([available keys](http://wiki.garrysmod.com/page/Enums/IN)) |
+| Pickup's key | Decimal | Set the key you need to press to pick up an item and store it in the trunk ([available keys](http://wiki.garrysmod.com/page/Enums/IN)) |
+| Use fastDL | Boolean | Activate (checked) or not (unchecked) the fastDL downloads of the sounds |
+## Entities whitelist: 
+#### How to add an entity to the whitelist:
+1. Get the class of the entity you want to add in the whitelist, there are many ways to obtain it
+    * Open your spawnlist, find the entity you want to add and make a right click on it and click on "Copy to clipboard"
+    * Look at your entity in the game and type in your client console: `lua_run_cl print(LocalPlayer():GetEyeTrace().Entity:GetClass())` **sv_cheats** needs to be activated
+1. Type the entity's class in the field "_Entity class_"
+1. Add the entity by clicking on the "_Add_" button
+#### How to remove an entity from the whitelist:
+1. Click on the entity class you want to remove in the list
+1. Click on the "_Remove selected entity_" button
+## Vehicles blacklist: 
+#### How to add a vehicle to the blacklist:
+1. Get the model of the vehicle you want to add in the blacklist, there are many ways to obtain it, I'll give you the simplest one
+    * Look at the vehicle in the game and type in your client console: `lua_run_cl print(LocalPlayer():GetEyeTrace().Entity:GetModel())` **sv_cheats** needs to be activated
+1. Type the vehicle's model in the field "_Vehicle model_"
+1. Add the vehicle by clicking on the "_Add_" button
+#### How to remove a vehicle from the blacklist:
+1. Click on the vehicle model you want to remove in the list
+1. Click on the "_Remove selected vehicle_" button
+
+> # Careful, you need to click on the "_Validate_" button to save the changes you made
+
+***
+There are only three things you can edit in the config file, this information are not destined to change, that's why they are in the config file.
+* ## Allowed ranks:
