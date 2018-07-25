@@ -41,4 +41,25 @@ Here is some information about the filing of this menu.
 
 ***
 There are only three things you can edit in the config file, this information are not destined to change, that's why they are in the config file.
-* ## Allowed ranks:
+## Allowed ranks:
+- Put in the table "_V.CTS.allowedRanks_" the ranks allowed to open the config menu
+```lua
+V.CTS.allowedRanks = {
+    ["rank"] = true,
+    -- example: ["admin"] = true,
+}
+```
+## Allowed players:
+- Put in the table "_V.CTS.allowedSteamID_" the steamID of the player allowed to open the config menu
+```lua
+V.CTS.allowedSteamID = {
+    ["steamID32"] = true,
+    -- example: ["STEAM_0:0:89803405"] = true,
+}
+```
+## Language:
+- Write in the language you want to use among the available languages
+```lua
+V.CTS.Language = "lang"
+-- example: V.CTS.Language = "en"
+```
