@@ -3,6 +3,7 @@
 ***
 
 As you can see, there is an in-game configuration menu. Therefore, you can edit the script's settings without going into a config file. It's rather simple, huh ;)
+#### Type "`cts_config`" in console to open the menu
 
 ![](https://i.imgur.com/vQpUBYD.gif)
 
