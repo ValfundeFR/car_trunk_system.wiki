@@ -5,7 +5,7 @@
 Here you have a tool for your moderators, with it, you can remove a trunk, open a trunk no matter the distance and you can also dump a trunk.
 * Class tool: `cts_admin-tool`
 
-![](https://i.imgur.com/b2PCtD3.gif)
+![](https://i.imgur.com/tMrPtfI.gif)
 ***
 
 As you can see, there is an in-game configuration menu. Therefore, you can edit the script's settings without going into a config file. It's rather simple, huh ;)
