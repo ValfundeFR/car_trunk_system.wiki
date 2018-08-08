@@ -3,7 +3,7 @@
 ### If you have any problem, make a gmodstore ticket.
 ***
 Here you have a tool for your moderators, with it, you can remove a trunk, open a trunk no matter the distance and you can also dump a trunk.
-* Class tool: `cts_admin-tool`
+* Tool class: `cts_admin-tool`
 
 ![](https://i.imgur.com/tMrPtfI.gif)
 ***
