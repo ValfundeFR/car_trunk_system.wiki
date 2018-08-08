@@ -4,11 +4,13 @@
 ***
 ### Moderator menu
 Here you have a tool for your moderators, with it, you can clean a trunk, open a trunk no matter the distance and you can also dump a trunk.
+
+> To open the menu, look at a car, take your admin tool and click on the car with it.
 * Tool class: `cts_admin-tool`
 
 ![](https://i.imgur.com/tMrPtfI.gif)
 ***
-
+### Configuration menu 
 As you can see, there is an in-game configuration menu. Therefore, you can edit the script's settings without going into a config file. It's rather simple, huh ;)
 #### Type "`cts_config`" in console to open the menu
 
