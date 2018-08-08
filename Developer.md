@@ -86,8 +86,9 @@ _Remove an entity from the trunk_
 
 1. 
 ```lua
+-- Drop all items from the trunk
 -- car is a vehicle in the server...
-if car.carInv then
+if car.carInv then -- check if the car has a trunk
     for i = 1, #car.carInv do
         V.CTS.removeEntity( car, 1 )
     end
