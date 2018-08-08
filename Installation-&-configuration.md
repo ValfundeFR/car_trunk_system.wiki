@@ -1,3 +1,5 @@
+**English isn't my primary language. Therefore, it is possible to find some spelling errors, I'm sorry in advance.**
+***
 ### Configuration of the script.
 
 ### If you have any problem or question, make a gmodstore ticket or add me on steam ( write a comment before adding me or you'll be denied ).
