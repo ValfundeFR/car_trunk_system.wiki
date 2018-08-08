@@ -1,8 +1,9 @@
 ### Configuration of the script.
 
-### If you have any problem, make a gmodstore ticket or add me on steam ( write a comment before adding me or you'll be denied ).
+### If you have any problem or question, make a gmodstore ticket or add me on steam ( write a comment before adding me or you'll be denied ).
 ***
-Here you have a tool for your moderators, with it, you can remove a trunk, open a trunk no matter the distance and you can also dump a trunk.
+### Moderator menu
+Here you have a tool for your moderators, with it, you can clean a trunk, open a trunk no matter the distance and you can also dump a trunk.
 * Tool class: `cts_admin-tool`
 
 ![](https://i.imgur.com/tMrPtfI.gif)
