@@ -10,7 +10,7 @@ Here you have a tool for your moderators, with it, you can clean a trunk, open a
 > To open the menu, look at a car, take your admin tool and click on the car with it.
 * Tool class: `cts_admin-tool`
 
-![](https://i.imgur.com/tMrPtfI.gif)
+![](https://i.gyazo.com/1bbdc7c7fdbbbfe1ff41f41ac278368f.gif)
 ***
 ### Configuration menu 
 As you can see, there is an in-game configuration menu. Therefore, you can edit the script's settings without going into a config file. It's rather simple, huh ;)
