@@ -25,6 +25,7 @@ Here is some information about the filing of this menu.
 | Opening distance | Positive decimal number | Necessary distance between the player and the back of the car to open the trunk |
 | Pickup's distance | Positive decimal number | Necessary distance between the player, the entity he wants to pick up and the back of the car to store the entity in the trunk |
 | Enable sounds | Boolean | Activate (checked) or not (unchecked) the sounds of the trunk |
+| Enable bodygroups | Boolean | Activate (checked) or not (unchecked) the bodygroups of the trunk (working only with available cars)|
 | Opening key | Decimal | Set the key you need to press to open the trunk ([available keys](http://wiki.garrysmod.com/page/Enums/IN)) |
 | Pickup's key | Decimal | Set the key you need to press to pick up an item and store it in the trunk ([available keys](http://wiki.garrysmod.com/page/Enums/IN)) |
 | Use fastDL | Boolean | Activate (checked) or not (unchecked) the fastDL downloads of the sounds |
