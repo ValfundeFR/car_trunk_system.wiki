@@ -16,7 +16,7 @@ Here you have a tool for your moderators, with it, you can clean a trunk, open a
 As you can see, there is an in-game configuration menu. Therefore, you can edit the script's settings without going into a config file. It's rather simple, huh ;)
 #### Type "`cts_config`" in console to open the menu
 
-![](https://i.imgur.com/schsOCP.gif)
+![](https://i.imgur.com/WSX038V.gif)
 
 Here is some information about the filing of this menu.
 ## Main configuration:
